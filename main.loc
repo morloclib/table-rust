@@ -1,0 +1,29 @@
+--' Rust implementations of the table module
+module table-rust (*)
+
+import table
+import vector-rust
+import root-rust
+
+type Rust => (Table (n :: Nat) (r :: Rec)) = "rustmorloc::arrow_array::RecordBatch" n r
+
+source Rust from "table.rs"
+    ( "morloc_tbl_asCol"         as asCol
+    , "morloc_tbl_nrow"          as nrow
+    , "morloc_tbl_ncol"          as ncol
+    , "morloc_tbl_names"         as names
+    , "morloc_tbl_sliceRows"     as sliceRows
+    , "morloc_tbl_filterRows"    as filterRows
+    , "morloc_tbl_pickRows"      as pickRows
+    , "morloc_tbl_distinctRows"  as distinctRows
+    , "morloc_tbl_sortRows"      as sortRows
+    , "morloc_tbl_getCol"        as getCol
+    , "morloc_tbl_setCol"        as setCol
+    , "morloc_tbl_setCol"        as addCol
+    , "morloc_tbl_dropCols"      as dropCols
+    , "morloc_tbl_selectCols"    as selectCols
+    , "morloc_tbl_selectCols"    as selectColsDyn
+    , "morloc_tbl_renameCol"     as renameCol
+    , "morloc_tbl_rbind"         as rbind
+    , "morloc_tbl_cbind"         as cbind
+    )

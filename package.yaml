@@ -1,0 +1,17 @@
+name: table-rust
+version: 0.1.0
+homepage: https://github.com/morloclib/table-rust
+synopsis: Rust implementations for the table stdlib module
+description: Arrow-backed Table operations on arrow-rs RecordBatch.
+category: data
+license: MIT
+author: "Zebulun Arendsee"
+maintainer: "z@morloc.io"
+github: https://github.com/morloclib/table-rust
+bug-reports: https://github.com/morloclib/table-rust
+# On the arrow minor version rustmorloc builds against, so a pool resolves
+# them to versions the environment lock can keep and later builds need no
+# network.
+rust-deps:
+  arrow-select: "~58.1"
+  arrow-row: "~58.1"
