@@ -1,4 +1,4 @@
-module test-table-rust (test)
+module table-rust.test (test)
 
 import table.test (test)
 import table-rust
